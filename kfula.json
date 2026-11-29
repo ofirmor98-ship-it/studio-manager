@@ -1,0 +1,16 @@
+{
+ "manifest": {
+  "v": 1,
+  "app": "kfla",
+  "version": "2.0.1",
+  "build": "2.0.1",
+  "date": "29.11.2026",
+  "notes": "",
+  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/kf-v2.0.1-20261129-1111/Kfula-2.0.1-20261129-1111.zip",
+  "sha256": "0f486f860ed3a0dee92003b782f4e5d859e0af8ad1d75d49f2d61ca97ee7f400",
+  "size": 84224850,
+  "mandatory": false
+ },
+ "sig": "uU5Vp5b4CkfRDkLM4ihQszZyi4OhqThEPfjIsbKncMqrMRXxGMLb32CY5VqD1dnLEV2P4Ci0lhwjIxHWvYmqCg",
+ "body": "eyJhcHAiOiJrZmxhIiwiYnVpbGQiOiIyLjAuMSIsImRhdGUiOiIyOS4xMS4yMDI2IiwibWFuZGF0b3J5IjpmYWxzZSwibm90ZXMiOiIiLCJzaGEyNTYiOiIwZjQ4NmY4NjBlZDNhMGRlZTkyMDAzYjc4MmY0ZTVkODU5ZTBhZjhhZDFkNzVkNDlmMmQ2MWNhOTdlZTdmNDAwIiwic2l6ZSI6ODQyMjQ4NTAsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9vZmlybW9yOTgtc2hpcC1pdC9zdHVkaW8tbWFuYWdlci9yZWxlYXNlcy9kb3dubG9hZC9rZi12Mi4wLjEtMjAyNjExMjktMTExMS9LZnVsYS0yLjAuMS0yMDI2MTEyOS0xMTExLnppcCIsInYiOjEsInZlcnNpb24iOiIyLjAuMSJ9"
+}
