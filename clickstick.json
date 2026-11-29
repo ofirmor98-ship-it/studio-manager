@@ -2,15 +2,15 @@
  "manifest": {
   "v": 1,
   "app": "clst",
-  "version": "2.82",
-  "build": "2.82",
-  "date": "26.11.2026",
+  "version": "2.87",
+  "build": "2.87",
+  "date": "29.11.2026",
   "notes": "",
-  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/cs-v2.82-20261126-0223/ClickStick-2.82-20261126-0223.zip",
-  "sha256": "4d04723f8edfa64ea7017ecdb848ddac31559dde0781e9be754e0f9137a5220b",
-  "size": 8841689,
+  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/cs-v2.87-20261129-1109/ClickStick-2.87-20261129-1109.zip",
+  "sha256": "0d33b92d99984cb3160efe00a99ae431282f6a3cf330984970e30be8574abd99",
+  "size": 8860173,
   "mandatory": false
  },
- "sig": "k6RmuS3_xRRlR2yHVLBObM8L86mhJKl2All7MPaXCpzugnAfvpOp2ytZu0E0eqIoh4imwAPSFRyDrhs4fUInAw",
- "body": "eyJhcHAiOiJjbHN0IiwiYnVpbGQiOiIyLjgyIiwiZGF0ZSI6IjI2LjExLjIwMjYiLCJtYW5kYXRvcnkiOmZhbHNlLCJub3RlcyI6IiIsInNoYTI1NiI6IjRkMDQ3MjNmOGVkZmE2NGVhNzAxN2VjZGI4NDhkZGFjMzE1NTlkZGUwNzgxZTliZTc1NGUwZjkxMzdhNTIyMGIiLCJzaXplIjo4ODQxNjg5LCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vb2Zpcm1vcjk4LXNoaXAtaXQvc3R1ZGlvLW1hbmFnZXIvcmVsZWFzZXMvZG93bmxvYWQvY3MtdjIuODItMjAyNjExMjYtMDIyMy9DbGlja1N0aWNrLTIuODItMjAyNjExMjYtMDIyMy56aXAiLCJ2IjoxLCJ2ZXJzaW9uIjoiMi44MiJ9"
+ "sig": "A7VWFQUmMHvyBqMByijrpmr1_6yt8gJNeIZmznsdpdB-xnmf1EsNpkfioCzA1E5rmrHzT1vBUprR4OosG_3hCw",
+ "body": "eyJhcHAiOiJjbHN0IiwiYnVpbGQiOiIyLjg3IiwiZGF0ZSI6IjI5LjExLjIwMjYiLCJtYW5kYXRvcnkiOmZhbHNlLCJub3RlcyI6IiIsInNoYTI1NiI6IjBkMzNiOTJkOTk5ODRjYjMxNjBlZmUwMGE5OWFlNDMxMjgyZjZhM2NmMzMwOTg0OTcwZTMwYmU4NTc0YWJkOTkiLCJzaXplIjo4ODYwMTczLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vb2Zpcm1vcjk4LXNoaXAtaXQvc3R1ZGlvLW1hbmFnZXIvcmVsZWFzZXMvZG93bmxvYWQvY3MtdjIuODctMjAyNjExMjktMTEwOS9DbGlja1N0aWNrLTIuODctMjAyNjExMjktMTEwOS56aXAiLCJ2IjoxLCJ2ZXJzaW9uIjoiMi44NyJ9"
 }
