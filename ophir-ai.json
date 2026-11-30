@@ -1,0 +1,16 @@
+{
+ "manifest": {
+  "v": 1,
+  "app": "ophir",
+  "version": "0.9.7",
+  "build": "0.9.7",
+  "date": "30.11.2026",
+  "notes": "",
+  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/ophir-v0.9.7-20261130-0217/OphirAI-0.9.7-20261130-0217.zip",
+  "sha256": "7b579363d546cbfe8a0b44c4e89159140e0db64f7a4eb6ce28bfb4ce02962d86",
+  "size": 265341,
+  "mandatory": false
+ },
+ "sig": "CLG0rx8s7Jzdx1RbyMevGNvZ8jMOpz8a_pipfIWXYH6RlDkRqa4vVstfVlHs36C4qE85vH_zcvWYxbMyrOJaAg",
+ "body": "eyJhcHAiOiJvcGhpciIsImJ1aWxkIjoiMC45LjciLCJkYXRlIjoiMzAuMTEuMjAyNiIsIm1hbmRhdG9yeSI6ZmFsc2UsIm5vdGVzIjoiIiwic2hhMjU2IjoiN2I1NzkzNjNkNTQ2Y2JmZThhMGI0NGM0ZTg5MTU5MTQwZTBkYjY0ZjdhNGViNmNlMjhiZmI0Y2UwMjk2MmQ4NiIsInNpemUiOjI2NTM0MSwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL29maXJtb3I5OC1zaGlwLWl0L3N0dWRpby1tYW5hZ2VyL3JlbGVhc2VzL2Rvd25sb2FkL29waGlyLXYwLjkuNy0yMDI2MTEzMC0wMjE3L09waGlyQUktMC45LjctMjAyNjExMzAtMDIxNy56aXAiLCJ2IjoxLCJ2ZXJzaW9uIjoiMC45LjcifQ"
+}
