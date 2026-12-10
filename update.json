@@ -2,14 +2,14 @@
  "manifest": {
   "v": 1,
   "app": "AI Photo Studio Pro",
-  "version": "1.35.0",
-  "build": "1.35.0-fix55",
-  "date": "27.11.2026",
+  "version": "1.38.0",
+  "build": "1.38.0-fix58",
+  "date": "11.12.2026",
   "notes": "",
-  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/v1.35.0-fix55-20261127-1150/AIPS-1.35.0-fix55-20261127-1150.zip",
-  "sha256": "d4f85e9d8a94573b70b38e162ddec64284335103d563e10af4fc23d01914e881",
-  "size": 35911950,
+  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/v1.38.0-fix58-20261211-0049/AIPS-1.38.0-fix58-20261211-0049.zip",
+  "sha256": "9f35fc919765d4a4fdd3ba5ba3b6873a7202dc8277dee6378a2fb6212d9578c0",
+  "size": 43819895,
   "mandatory": false
  },
- "sig": "xydVNXPathWHtg6n1tJRv23yAOgl4bKTTMPig4wiKKsPa3YvINVEXIwogoTErg8Uimv7XHbL4n2LZYWL9VJeDw"
+ "sig": "6eTHpkndtRAMa_AAsOsBSn9d4LMVRNpEP_p6Zo9gSuz55Wz8ieUBEutrmaVCo0ERHYNM2KYG4IUOKO4K1B4HBA"
 }
