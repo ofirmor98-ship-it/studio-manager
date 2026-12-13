@@ -1,0 +1,14 @@
+{
+ "control": {
+  "v": 1,
+  "app": "omag",
+  "stamp": 1797163302,
+  "date": "13.12.2026 14:01",
+  "blocked": [],
+  "messages": [],
+  "min_version": "",
+  "report_url": ""
+ },
+ "body": "eyJhcHAiOiJvbWFnIiwiYmxvY2tlZCI6W10sImRhdGUiOiIxMy4xMi4yMDI2IDE0OjAxIiwibWVzc2FnZXMiOltdLCJtaW5fdmVyc2lvbiI6IiIsInJlcG9ydF91cmwiOiIiLCJzdGFtcCI6MTc5NzE2MzMwMiwidiI6MX0",
+ "sig": "C_LvZqyw9vqrjLGZl1d0H_z80_puk_NRYQtHfYk8txicguLaqrJ2bFGLVSVbGy1SyfK_AtJSUJQsQSC59dfvAA"
+}
