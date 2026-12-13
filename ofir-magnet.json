@@ -1,0 +1,16 @@
+{
+ "manifest": {
+  "v": 1,
+  "app": "omag",
+  "version": "5.7",
+  "build": "5.7",
+  "date": "13.12.2026",
+  "notes": "",
+  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/om-v5.7-20261213-1356/OfirMagnet-5.7-20261213-1356.zip",
+  "sha256": "52efe0e7d31f0798a25af1df340fae50eb201881d2480ca97e1d01d5191b0b85",
+  "size": 4598278,
+  "mandatory": false
+ },
+ "sig": "loITlic58UyzmmhFVQ4Jm-1gsjeyhXVXAnUOFlkwbvUIvEAy1YhzcTxl6mrys-hFgx74qDaMISvDVd3CpP4kCw",
+ "body": "eyJhcHAiOiJvbWFnIiwiYnVpbGQiOiI1LjciLCJkYXRlIjoiMTMuMTIuMjAyNiIsIm1hbmRhdG9yeSI6ZmFsc2UsIm5vdGVzIjoiIiwic2hhMjU2IjoiNTJlZmUwZTdkMzFmMDc5OGEyNWFmMWRmMzQwZmFlNTBlYjIwMTg4MWQyNDgwY2E5N2UxZDAxZDUxOTFiMGI4NSIsInNpemUiOjQ1OTgyNzgsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9vZmlybW9yOTgtc2hpcC1pdC9zdHVkaW8tbWFuYWdlci9yZWxlYXNlcy9kb3dubG9hZC9vbS12NS43LTIwMjYxMjEzLTEzNTYvT2Zpck1hZ25ldC01LjctMjAyNjEyMTMtMTM1Ni56aXAiLCJ2IjoxLCJ2ZXJzaW9uIjoiNS43In0"
+}
