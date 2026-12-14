@@ -2,15 +2,15 @@
  "manifest": {
   "v": 1,
   "app": "omag",
-  "version": "5.7",
-  "build": "5.7",
-  "date": "13.12.2026",
+  "version": "5.9",
+  "build": "5.9",
+  "date": "14.12.2026",
   "notes": "",
-  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/om-v5.7-20261213-1356/OfirMagnet-5.7-20261213-1356.zip",
-  "sha256": "52efe0e7d31f0798a25af1df340fae50eb201881d2480ca97e1d01d5191b0b85",
-  "size": 4598278,
+  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/om-v5.9-20261214-1640/OfirMagnet-5.9-20261214-1640.zip",
+  "sha256": "c4a61957270bc6c8432a17a80d3c491d8b4e4ded9279d077d910e851ed69ad42",
+  "size": 4625296,
   "mandatory": false
  },
- "sig": "loITlic58UyzmmhFVQ4Jm-1gsjeyhXVXAnUOFlkwbvUIvEAy1YhzcTxl6mrys-hFgx74qDaMISvDVd3CpP4kCw",
- "body": "eyJhcHAiOiJvbWFnIiwiYnVpbGQiOiI1LjciLCJkYXRlIjoiMTMuMTIuMjAyNiIsIm1hbmRhdG9yeSI6ZmFsc2UsIm5vdGVzIjoiIiwic2hhMjU2IjoiNTJlZmUwZTdkMzFmMDc5OGEyNWFmMWRmMzQwZmFlNTBlYjIwMTg4MWQyNDgwY2E5N2UxZDAxZDUxOTFiMGI4NSIsInNpemUiOjQ1OTgyNzgsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9vZmlybW9yOTgtc2hpcC1pdC9zdHVkaW8tbWFuYWdlci9yZWxlYXNlcy9kb3dubG9hZC9vbS12NS43LTIwMjYxMjEzLTEzNTYvT2Zpck1hZ25ldC01LjctMjAyNjEyMTMtMTM1Ni56aXAiLCJ2IjoxLCJ2ZXJzaW9uIjoiNS43In0"
+ "sig": "qCmC1hWANt6OhaQw6AxuvWjXT1H1kS6dMd7ziSTzTk8QwiDETH-CNhhBFNTtijyadfxJjP_TP6RY62HmR1_3Bg",
+ "body": "eyJhcHAiOiJvbWFnIiwiYnVpbGQiOiI1LjkiLCJkYXRlIjoiMTQuMTIuMjAyNiIsIm1hbmRhdG9yeSI6ZmFsc2UsIm5vdGVzIjoiIiwic2hhMjU2IjoiYzRhNjE5NTcyNzBiYzZjODQzMmExN2E4MGQzYzQ5MWQ4YjRlNGRlZDkyNzlkMDc3ZDkxMGU4NTFlZDY5YWQ0MiIsInNpemUiOjQ2MjUyOTYsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9vZmlybW9yOTgtc2hpcC1pdC9zdHVkaW8tbWFuYWdlci9yZWxlYXNlcy9kb3dubG9hZC9vbS12NS45LTIwMjYxMjE0LTE2NDAvT2Zpck1hZ25ldC01LjktMjAyNjEyMTQtMTY0MC56aXAiLCJ2IjoxLCJ2ZXJzaW9uIjoiNS45In0"
 }
