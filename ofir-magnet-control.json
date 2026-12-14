@@ -2,13 +2,13 @@
  "control": {
   "v": 1,
   "app": "omag",
-  "stamp": 1797163315,
-  "date": "13.12.2026 14:01",
+  "stamp": 1797259294,
+  "date": "14.12.2026 16:41",
   "blocked": [],
   "messages": [],
   "min_version": "",
   "report_url": ""
  },
- "body": "eyJhcHAiOiJvbWFnIiwiYmxvY2tlZCI6W10sImRhdGUiOiIxMy4xMi4yMDI2IDE0OjAxIiwibWVzc2FnZXMiOltdLCJtaW5fdmVyc2lvbiI6IiIsInJlcG9ydF91cmwiOiIiLCJzdGFtcCI6MTc5NzE2MzMxNSwidiI6MX0",
- "sig": "9Ss5oHAEbJO9Pv9S-ZrzB0aJ1ydT-WpmkNqlL7QqZjpoSacIME9cfaDpC2RcwLVPfRvQ8f4kwJ5ltIjuXEPpCQ"
+ "body": "eyJhcHAiOiJvbWFnIiwiYmxvY2tlZCI6W10sImRhdGUiOiIxNC4xMi4yMDI2IDE2OjQxIiwibWVzc2FnZXMiOltdLCJtaW5fdmVyc2lvbiI6IiIsInJlcG9ydF91cmwiOiIiLCJzdGFtcCI6MTc5NzI1OTI5NCwidiI6MX0",
+ "sig": "RVZVpdmLSSGcLBhPRKVwGjKnwvhNsVNdubhArmJVgE8ITdjgTwCNPFRvQXpiAF_JM6BxD3Gz6XHVM2zjBYrFDg"
 }
