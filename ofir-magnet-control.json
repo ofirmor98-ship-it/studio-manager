@@ -2,13 +2,14 @@
  "control": {
   "v": 1,
   "app": "omag",
-  "stamp": 1797286258,
-  "date": "15.12.2026 00:10",
+  "stamp": 1798414760,
+  "date": "28.12.2026 01:39",
   "blocked": [],
   "messages": [],
   "min_version": "",
-  "report_url": ""
+  "report_url": "https://script.google.com/macros/s/AKfycby576Q1Y21QJYyCupedrrkTvRiHU03ra0oZ95stxI-u0hd_KCq5BgEabFjJ_7cvaCta/exec",
+  "link_base": "https://ofirmor98-ship-it.github.io/studio-manager/g/"
  },
- "body": "eyJhcHAiOiJvbWFnIiwiYmxvY2tlZCI6W10sImRhdGUiOiIxNS4xMi4yMDI2IDAwOjEwIiwibWVzc2FnZXMiOltdLCJtaW5fdmVyc2lvbiI6IiIsInJlcG9ydF91cmwiOiIiLCJzdGFtcCI6MTc5NzI4NjI1OCwidiI6MX0",
- "sig": "LMKxj1m1oKIa_nv1eVQf3fgbA3LyRjBHGtJrdKswRTuYWyi3kBx--HQ-5uds-cLkIAqUh3a0uIWcJ3yIGh5nBw"
+ "body": "eyJhcHAiOiJvbWFnIiwiYmxvY2tlZCI6W10sImRhdGUiOiIyOC4xMi4yMDI2IDAxOjM5IiwibGlua19iYXNlIjoiaHR0cHM6Ly9vZmlybW9yOTgtc2hpcC1pdC5naXRodWIuaW8vc3R1ZGlvLW1hbmFnZXIvZy8iLCJtZXNzYWdlcyI6W10sIm1pbl92ZXJzaW9uIjoiIiwicmVwb3J0X3VybCI6Imh0dHBzOi8vc2NyaXB0Lmdvb2dsZS5jb20vbWFjcm9zL3MvQUtmeWNieTU3NlExWTIxUUpZeUN1cGVkcnJrVHZSaUhVMDNyYTBvWjk1c3R4SS11MGhkX0tDcTVCZ0VhYkZqSl83Y3ZhQ3RhL2V4ZWMiLCJzdGFtcCI6MTc5ODQxNDc2MCwidiI6MX0",
+ "sig": "LnRUq3EieC8EMfbaKnTzAp8Lx8tvQTyRXiT3I4vr8Lymo0mBA-5Om8NtRGdSlVuGp-ZSZwW5HGDafgnWrKyOAg"
 }
