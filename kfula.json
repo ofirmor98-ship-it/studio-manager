@@ -2,15 +2,15 @@
  "manifest": {
   "v": 1,
   "app": "kfla",
-  "version": "2.6.4",
-  "build": "2.6.4",
-  "date": "24.12.2026",
-  "notes": "AI",
-  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/kf-v2.6.4-20261224-1820/Kfula-2.6.4-20261224-1820.zip",
-  "sha256": "975e20713288556c03075e48eef7c7245cce8868b53495a73c539b90650e6548",
-  "size": 45289281,
+  "version": "2.7.2",
+  "build": "2.7.2",
+  "date": "27.12.2026",
+  "notes": "",
+  "url": "https://github.com/ofirmor98-ship-it/studio-manager/releases/download/kf-v2.7.2-20261227-0323/Kfula-2.7.2-20261227-0323.zip",
+  "sha256": "3c99b5d3e210f2b20dd2b07aa0f7fd22047a5cee5d925636411a202eb9fa4a82",
+  "size": 114268635,
   "mandatory": false
  },
- "sig": "gKFgpqk54EN6wl0uUMzW85EWxvosZ4WFVPFiI5p7NP0nCD9e9FqVL5RhG0racjDAS3TQkRYH10thBHpBp3J2AA",
- "body": "eyJhcHAiOiJrZmxhIiwiYnVpbGQiOiIyLjYuNCIsImRhdGUiOiIyNC4xMi4yMDI2IiwibWFuZGF0b3J5IjpmYWxzZSwibm90ZXMiOiJBSSIsInNoYTI1NiI6Ijk3NWUyMDcxMzI4ODU1NmMwMzA3NWU0OGVlZjdjNzI0NWNjZTg4NjhiNTM0OTVhNzNjNTM5YjkwNjUwZTY1NDgiLCJzaXplIjo0NTI4OTI4MSwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL29maXJtb3I5OC1zaGlwLWl0L3N0dWRpby1tYW5hZ2VyL3JlbGVhc2VzL2Rvd25sb2FkL2tmLXYyLjYuNC0yMDI2MTIyNC0xODIwL0tmdWxhLTIuNi40LTIwMjYxMjI0LTE4MjAuemlwIiwidiI6MSwidmVyc2lvbiI6IjIuNi40In0"
+ "sig": "_nbEr75_toSxwqWa_XukYkuaA5WgVNAx4JErb7bfEoYSgkjsXpRmMYtU1T6dQp5X_CCSl3Mp2Sn04pmpnj6-CA",
+ "body": "eyJhcHAiOiJrZmxhIiwiYnVpbGQiOiIyLjcuMiIsImRhdGUiOiIyNy4xMi4yMDI2IiwibWFuZGF0b3J5IjpmYWxzZSwibm90ZXMiOiIiLCJzaGEyNTYiOiIzYzk5YjVkM2UyMTBmMmIyMGRkMmIwN2FhMGY3ZmQyMjA0N2E1Y2VlNWQ5MjU2MzY0MTFhMjAyZWI5ZmE0YTgyIiwic2l6ZSI6MTE0MjY4NjM1LCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vb2Zpcm1vcjk4LXNoaXAtaXQvc3R1ZGlvLW1hbmFnZXIvcmVsZWFzZXMvZG93bmxvYWQva2YtdjIuNy4yLTIwMjYxMjI3LTAzMjMvS2Z1bGEtMi43LjItMjAyNjEyMjctMDMyMy56aXAiLCJ2IjoxLCJ2ZXJzaW9uIjoiMi43LjIifQ"
 }
