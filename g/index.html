@@ -1,0 +1,23 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>עמדת המגנטים</title>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0d1117;color:#fff;font:18px/1.6 Arial,sans-serif;text-align:center}main{padding:24px;max-width:420px}h1{font-size:26px;margin:18px 0 6px}p{color:#b8c0cc;margin:0}.s{width:54px;height:54px;margin:auto;border:5px solid #333c48;border-top-color:#f2ce8c;border-radius:50%;animation:r 1s linear infinite}@keyframes r{to{transform:rotate(360deg)}}.off .s{display:none}</style>
+<main id="box"><div class="s"></div><h1 id="t">רגע, מתחברים…</h1><p id="m">עמדת הצילום תיפתח לבד.</p></main>
+<script>
+const RELAY="https://script.google.com/macros/s/AKfycby576Q1Y21QJYyCupedrrkTvRiHU03ra0oZ95stxI-u0hd_KCq5BgEabFjJ_7cvaCta/exec",id=location.hash.slice(1),$=x=>document.getElementById(x);let n=0;
+function say(t,m,off){$('t').textContent=t;$('m').textContent=m;$('box').className=off?'off':''}
+async function get(u,ms){const c=new AbortController(),k=setTimeout(()=>c.abort(),ms);try{return await(await fetch(u,{cache:'no-store',signal:c.signal})).json()}finally{clearTimeout(k)}}
+async function go(){
+ n++;
+ try{
+  const url=(await get(RELAY+'?link='+id,20000)).url||'';
+  if(/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(url)){
+   const i=await get(url+'/info?event='+id,9000);
+   if(!i.error){location.replace(url+'/?event='+id);return}
+   if(i.error==='הקישור אינו זמין'){say('הקישור הזה כבר לא פעיל','בקשו מהצלם את ה־QR החדש של האירוע.',true);return}
+  }
+ }catch(e){}
+ say('העמדה מתחברת…','השאירו את הדף פתוח. ברגע שהעמדה תתחבר הוא יעבור אליה לבד.');
+ setTimeout(go,Math.min(5000+n*1000,15000));
+}
+if(/^([0-9a-f]{24}|[0-9a-f]{32})$/.test(id))go();else say('הקישור לא מלא','סרקו שוב את ה־QR של האירוע.',true);
+addEventListener('hashchange',()=>location.reload());
+</script></html>
